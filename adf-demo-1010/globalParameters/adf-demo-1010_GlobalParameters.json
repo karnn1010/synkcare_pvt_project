@@ -1,0 +1,6 @@
+{
+	"Logic_app_api": {
+		"type": "string",
+		"value": "demo_key"
+	}
+}
