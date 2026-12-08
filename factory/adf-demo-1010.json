@@ -1,0 +1,22 @@
+{
+	"name": "adf-demo-1010",
+	"properties": {
+		"globalParameters": {
+			"Logic_app_api": {
+				"type": "string",
+				"value": "demo_key"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southeastasia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4721db64-1a46-423d-8368-96f5c98800e8",
+		"tenantId": "bb222b9e-0398-44f1-aa0d-b3128b23556c"
+	}
+}
