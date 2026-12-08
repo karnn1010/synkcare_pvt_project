@@ -1,0 +1,1 @@
+# synkcare_pvt_project
